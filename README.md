@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Mohamed Khamees</h1>
+<h1 align="center">Hi 👋, I'm Mohamed Khamees Ahmed</h1>
 
 <h3 align="center">
   Front-End Developer & UI/UX Designer
